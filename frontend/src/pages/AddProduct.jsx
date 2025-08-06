@@ -23,7 +23,7 @@ function AddProduct(){
         e.preventDefault();
 
         try{
-            const res = await axiosInstance.post('/products',formData);
+            await axiosInstance.post('/products',formData);
             alert('Product added successfully');
             navigate('/products');
         }catch(err){

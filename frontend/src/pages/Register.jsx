@@ -18,7 +18,7 @@ function Register() {
       localStorage.setItem('userToken', res.data.token); // Save JWT token
       navigate('/products');
     } catch (err) {
-      alert(err.response.data.message);
+      alert(err.response?.data?.message || 'An error occurred during registration.');
     }
   };
 
